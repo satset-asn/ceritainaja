@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ceritain Aja — Channel YouTube</title>
+<meta name="description" content="Ceritain Aja — cerita komedi seru setiap hari pukul 19:00 WIB. Video terpopuler 1,4 juta views. Subscribe sekarang!">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--red:#ff0033;--red2:#cc0029;--bg:#0d0d12;--card:#16161f;--ink:#fff;--muted:#a1a1b3;--gold:#e8b923}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;overflow-x:hidden}
+  .top{height:6px;background:linear-gradient(90deg,var(--red),var(--gold),var(--red));background-size:200% 100%;animation:slide 4s linear infinite}
+  @keyframes slide{to{background-position:200% 0}}
+  .wrap{max-width:860px;margin:auto;padding:2.5rem 1.2rem;text-align:center}
+  .play{width:110px;height:110px;border-radius:28px;background:linear-gradient(135deg,var(--red),var(--red2));display:flex;align-items:center;justify-content:center;font-size:2.8rem;margin:0 auto 1.4rem;box-shadow:0 14px 50px rgba(255,0,51,.5);animation:pulse 2.4s infinite;text-decoration:none;color:#fff}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  .kicker{display:inline-block;background:rgba(255,0,51,.14);border:1px solid rgba(255,0,51,.5);color:#ff6b8a;font-size:.75rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:.4rem 1.2rem;border-radius:999px;margin-bottom:1.1rem}
+  h1{font-size:clamp(2.2rem,6vw,3.4rem);font-weight:900;letter-spacing:-1px}
+  h1 span{color:var(--red)}
+  p.tag{color:var(--muted);margin:1rem auto 1.6rem;font-size:1.05rem;max-width:560px}
+  .stats{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+  .stat{background:var(--card);border:1px solid #26262f;padding:.7rem 1.2rem;border-radius:14px;min-width:130px}
+  .stat b{display:block;font-size:1.25rem;color:var(--gold)}
+  .stat span{font-size:.78rem;color:var(--muted)}
+  .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  a.sub{display:inline-flex;align-items:center;gap:.6rem;background:var(--red);color:#fff;font-weight:800;text-decoration:none;padding:1rem 2.4rem;border-radius:999px;font-size:1.02rem;transition:.2s;box-shadow:0 10px 34px rgba(255,0,51,.45)}
+  a.sub:hover{transform:translateY(-3px) scale(1.03)}
+  a.ghost{display:inline-flex;align-items:center;gap:.5rem;border:1px solid #33333f;color:var(--ink);text-decoration:none;padding:1rem 1.8rem;border-radius:999px;font-weight:700;transition:.2s}
+  a.ghost:hover{border-color:var(--red)}
+  .section{margin-top:3rem;text-align:left}
+  .section h2{font-size:1.25rem;font-weight:800;margin-bottom:.3rem;text-align:center}
+  .section .sub2{color:var(--muted);font-size:.88rem;text-align:center;margin-bottom:1.4rem}
+  .feat{display:block;background:var(--card);border:1px solid #26262f;border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);transition:.2s}
+  .feat:hover{transform:translateY(-3px);border-color:rgba(255,0,51,.6)}
+  .feat .fthumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#1f1f2b,#2b2b3a)}
+  .feat .fthumb img,.vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{position:absolute;top:.8rem;left:.8rem;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:1px;padding:.35rem .8rem;border-radius:999px}
+  .feat .fb{padding:1.1rem 1.2rem}
+  .feat h3{font-size:1.1rem;margin-bottom:.3rem}
+  .feat p{font-size:.85rem;color:var(--muted)}
+  .feat p b{color:var(--gold)}
+  .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+  .vcard{display:block;background:var(--card);border:1px solid #26262f;border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);transition:.2s}
+  .vcard:hover{transform:translateY(-4px);border-color:rgba(255,0,51,.5)}
+  .vthumb{aspect-ratio:16/9;background:linear-gradient(135deg,#1f1f2b,#2b2b3a)}
+  .vcard .vb{padding:.9rem 1rem}
+  .vcard h3{font-size:.92rem;margin-bottom:.25rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .vcard p{font-size:.78rem;color:var(--muted)}
+  .social{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem}
+  .social a{display:inline-flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid #26262f;color:var(--ink);text-decoration:none;padding:.7rem 1.3rem;border-radius:999px;font-size:.85rem;font-weight:700;transition:.2s}
+  .social a:hover{border-color:var(--red)}
+  footer{margin-top:3.5rem;color:var(--muted);font-size:.78rem;padding-bottom:2rem}
+</style>
+</head>
+<body>
+<div class="top"></div>
+<div class="wrap">
+  <a class="play" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener" aria-label="Channel Ceritain Aja">▶</a>
+  <div class="kicker">🎬 YouTube Channel</div>
+  <h1>Ceritain <span>Aja</span></h1>
+  <p class="tag">Cerita komedi seru setiap hari — langsung ke intinya, tanpa basa-basi. Video baru tayang pukul 19:00 WIB!</p>
+  <div class="stats">
+    <div class="stat"><b>4.000+</b><span>Subscriber</span></div>
+    <div class="stat"><b>330+</b><span>Video</span></div>
+    <div class="stat"><b>19:00 WIB</b><span>Video baru tiap hari</span></div>
+  </div>
+  <div class="btns">
+    <a class="sub" href="https://www.youtube.com/@founder89?sub_confirmation=1" target="_blank" rel="noopener">🔔 Subscribe</a>
+    <a class="ghost" href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener">▶ Ceritain Komedi</a>
+    <a class="ghost" href="https://frozenice.my.id" target="_blank" rel="noopener">🌐 Link lainnya</a>
+  </div>
+
+  <div class="section">
+    <h2>🔥 Paling Populer</h2>
+    <p class="sub2">Video yang paling banyak ditonton — 1,4 juta views</p>
+    <a class="feat" href="https://www.youtube.com/watch?v=vzsEnsYB6zw" target="_blank" rel="noopener">
+      <div class="fthumb"><img src="https://i.ytimg.com/vi/vzsEnsYB6zw/hqdefault.jpg" alt="Kurang Rp500, Nggak Boleh Masuk Kelas" loading="lazy"><span class="badge">🔥 1,5 JT VIEWS</span></div>
+      <div class="fb"><h3>Kurang Rp500, Nggak Boleh Masuk Kelas 😭</h3><p>Uang kas buat kejutan ulang tahun Bu Ratna — tapi kurang Rp500! <b>26 Okt 2026</b></p></div>
+    </a>
+  </div>
+
+  <div class="section">
+    <h2>🎬 Episode Terbaru</h2>
+    <p class="sub2">Serial komedi terbaru dari Ceritain Aja</p>
+    <div class="videos">
+      <a class="vcard" href="https://www.youtube.com/watch?v=IfCeQzeH2C8" target="_blank" rel="noopener">
+        <div class="vthumb"><img src="https://i.ytimg.com/vi/IfCeQzeH2C8/hqdefault.jpg" alt="Uang Obat Ibu Kurang Seribu Rupiah, Kebaikan Kasir Ini Bikin Nangis 😭" loading="lazy"></div>
+        <div class="vb"><h3>Uang Obat Ibu Kurang Seribu Rupiah, Kebaikan Kasir Ini Bikin Nangis 😭</h3><p>17 Des 2026</p></div>
+      </a>
+      <a class="vcard" href="https://www.youtube.com/watch?v=013cHQDGDRA" target="_blank" rel="noopener">
+        <div class="vthumb"><img src="https://i.ytimg.com/vi/013cHQDGDRA/hqdefault.jpg" alt="Niat Memviralkan Kasir Minimarket... Ujungnya Dibuat Malu Sendiri 😭" loading="lazy"></div>
+        <div class="vb"><h3>Niat Memviralkan Kasir Minimarket... Ujungnya Dibuat Malu Sendiri 😭</h3><p>16 Des 2026</p></div>
+      </a>
+      <a class="vcard" href="https://www.youtube.com/watch?v=NyczdFBVQzw" target="_blank" rel="noopener">
+        <div class="vthumb"><img src="https://i.ytimg.com/vi/NyczdFBVQzw/hqdefault.jpg" alt="Tas Mahasiswa Miskin Digeledah... Ternyata Isinya Bikin Dosen Nangis 😭" loading="lazy"></div>
+        <div class="vb"><h3>Tas Mahasiswa Miskin Digeledah... Ternyata Isinya Bikin Dosen Nangis 😭</h3><p>15 Des 2026</p></div>
+      </a>
+    </div>
+  </div>
+
+  <div class="social">
+    <a href="https://www.youtube.com/@founder89" target="_blank" rel="noopener">▶ YouTube · @founder89</a>
+    <a href="https://www.threads.net/@youlike.fy" target="_blank" rel="noopener">🧵 Threads · @youlike.fy</a>
+  </div>
+
+<style>
+  .eps2{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;text-align:left}
+  .eps2 a{background:var(--card);border:1px solid #26262f;border-radius:12px;padding:.7rem .85rem;text-decoration:none;color:var(--ink);transition:.15s;display:block}
+  .eps2 a:hover{border-color:rgba(255,0,51,.6)}
+  .eps2 b{display:block;font-size:.82rem;line-height:1.35}
+  .eps2 span{font-size:.72rem;color:var(--muted)}
+  .eps2 .soon{opacity:.75}
+  .eps2 .soon b::after{content:" — segera";color:var(--gold);font-weight:700}
+  .kontak{margin-top:2.5rem;font-size:.85rem;color:var(--muted);line-height:1.8}
+  .kontak a{color:var(--ink)}
+</style>
+
+<div class="section">
+  <h2>📺 Semua Episode</h2>
+  <p class="sub2">Serial Ceritain Komedi — klik judul untuk menonton episodenya</p>
+  <div class="eps2">
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>001 — Joki Hari Sempurna</b><span>15 Okt 2026</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>002 — Kapan Giliranmu?</b><span>16 Okt 2026</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>003 — Resign Palsu</b><span>Episode 003</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>004 — Pacar Sultan Palsu</b><span>Episode 004</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>005 — Izin Main</b><span>Episode 005</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>006 — Pengantin di Lift</b><span>20 Okt 2026</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>007 — Obat Ngambek</b><span>Episode 007</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>008 — Firaun</b><span>Episode 008</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>009 — Belum Izin Istri</b><span>Episode 009</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>010 — Pulang Malam</b><span>Episode 010</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>011 — Sembunyi di Pohon</b><span>Episode 011</span></a>
+    <a href="https://www.youtube.com/watch?v=vzsEnsYB6zw" target="_blank" rel="noopener"><b>012 — Kurang Lima Ratus</b><span>1,5 jt views</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>013 — Ibu Tidak Pernah Marah</b><span>Episode 013</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>014 — Dua Pengawas Saling Musuhan</b><span>Episode 014</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>015 — Pura-Pura Sakit ke UGD</b><span>Episode 015</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>016 — Celana Absurd Bandara</b><span>Episode 016</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>017 — Denda Karcis Rp50.000</b><span>Episode 017</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>018 — Ibu Kos Judes vs Kurir</b><span>Episode 018</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLXz1OOFePXj7TV9ykOjGSRIv0bTRBxCbY" target="_blank" rel="noopener"><b>019 — Driver Ojol vs Guru Killer</b><span>Episode 019</span></a>
+    <a href="https://www.youtube.com/watch?v=AoX9Wxseym8" target="_blank" rel="noopener"><b>020 — Ambulans vs Horeg</b><span>3 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=3qYbUymmoKo" target="_blank" rel="noopener"><b>021 — Dompet Jatuh, Jebakan Berbalik</b><span>4 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=F_pjkt8sTwo" target="_blank" rel="noopener"><b>022 — Mati Lampu Sok Cool</b><span>5 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=peTVqJiAovo" target="_blank" rel="noopener"><b>023 — Bu RT Kursi Hilang</b><span>6 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=wiINIkN8E_4" target="_blank" rel="noopener"><b>024 — Diadu Domba Arisan</b><span>7 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=xxAyOpepunE" target="_blank" rel="noopener"><b>025 — Boleh Pacaran, Abi</b><span>8 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=5tOEZMTnSdI" target="_blank" rel="noopener"><b>026 — Bengkel Salah Bongkar</b><span>9 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=PF3g0ZcmbI4" target="_blank" rel="noopener"><b>027 — Panggilan ke-47</b><span>10 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=TyzeN4g4szU" target="_blank" rel="noopener"><b>028 — Preman Santun</b><span>11 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=GVTn5N7Kpmc" target="_blank" rel="noopener"><b>029 — Telepon Jasa Gusur</b><span>12 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=0mmZzHvQBmk" target="_blank" rel="noopener"><b>030 — Santri Gaul</b><span>13 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=PIyKyqU25f0" target="_blank" rel="noopener"><b>031 — Promosi Palsu</b><span>14 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=BKxJ4RE4fXU" target="_blank" rel="noopener"><b>032 — Dituduh Nyontek di Hackathon</b><span>15 Nov 2026</span></a>
+    <a href="https://www.youtube.com/watch?v=W9AKZXqwaSw" target="_blank" rel="noopener"><b>033 — Cilok Rondo</b><span>16 Nov 2026</span></a>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🗓 Jadwal Tayang Berikutnya</h2>
+  <p class="sub2">Semua 19:00 WIB — episode baru setiap hari</p>
+  <div class="eps2">
+    <a class="soon" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener"><b>069 — Bawa Nasi Garam ke Sekolah... Satu Kelas Mendadak Hening</b><span>18 Des 2026</span></a>
+    <a class="soon" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener"><b>070 — Nahan Pintu Buat Kakek Lelet… Giliran Dia yang Nahan Pintu Buat Aku</b><span>19 Des 2026</span></a>
+    <a class="soon" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener"><b>071 — Nemu Dompet Isi Rp3.500.000 di Jalan… Balasannya Bikin Merinding</b><span>20 Des 2026</span></a>
+    <a class="soon" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener"><b>072 — Dimarahi di Depan Pasar Gara-Gara Nolong Kakek… Ternyata Kakek Itu Pemilik Pasar</b><span>21 Des 2026</span></a>
+    <a class="soon" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener"><b>073 — Ibu Tanya 'Anak Baik?' — Bapak Kirim Foto Anak Jadi Astronot!</b><span>22 Des 2026</span></a>
+    <a class="soon" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener"><b>074 — KAKAK MINTA UANG KOS TIAP BULAN — TERNYATA DITABUNGIN 2 TAHUN BUAT ADEK!</b><span>23 Des 2026</span></a>
+    <a class="soon" href="https://www.youtube.com/@founder89" target="_blank" rel="noopener"><b>075 — Jeriken Ditendang Preman Kampung... Pas Kades Datang Langsung Pucat</b><span>24 Des 2026</span></a>
+  </div>
+  <p class="kontak">📬 Kontak / kerja sama: <a href="mailto:kontak@sat-set.my.id">kontak@sat-set.my.id</a><br>
+  💬 Punya ide cerita atau mau request topik? Tulis di kolom komentar video terbaru — ide penonton sering jadi episode berikutnya.</p>
+</div>
+
+  <footer>&copy; 2026 ceritainaja.my.id · Ceritain Aja</footer>
+</div>
+</body>
+</html>
